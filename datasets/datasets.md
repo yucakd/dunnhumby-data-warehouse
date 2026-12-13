@@ -8,32 +8,14 @@ The warehouse is built on the **Dunnhumby "The Complete Journey"** dataset: two 
 
 | # | File | What it contains | Rows | Download |
 |---|------|------------------|-----:|----------|
-| 1 | `transaction_data.csv` | Every product purchased, one row per receipt line | 2,595,732 | [Link](<LINK_1>) |
-| 2 | `product.csv` | Product catalog (department, brand, commodity, size) | 92,353 | [Link](<LINK_2>) |
-| 3 | `hh_demographic.csv` | Household demographics (only for a subset of households) | 801 | [Link](<LINK_3>) |
-| 4 | `campaign_desc.csv` | Campaign type and start/end day | 30 | [Link](<LINK_4>) |
-| 5 | `campaign_table.csv` | Which households received which campaign | 7,208 | [Link](<LINK_5>) |
-| 6 | `coupon.csv` | Coupons per campaign and the products they are valid for | 124,548 | [Link](<LINK_6>) |
-| 7 | `coupon_redempt.csv` | Coupons redeemed by each household | 2,318 | [Link](<LINK_7>) |
-| 8 | `causal_data.csv` | Products featured in the weekly mailer or an in-store display, by store and week | 36,786,524 | [Link](<LINK_8>) |
-
-## How the tables relate
-
-```mermaid
-erDiagram
-    hh_demographic ||--o{ transaction_data : "household_key"
-    hh_demographic ||--o{ campaign_table   : "household_key"
-    hh_demographic ||--o{ coupon_redempt   : "household_key"
-    product        ||--o{ transaction_data : "PRODUCT_ID"
-    product        ||--o{ coupon           : "PRODUCT_ID"
-    product        ||--o{ causal_data      : "PRODUCT_ID"
-    campaign_desc  ||--o{ campaign_table   : "CAMPAIGN"
-    campaign_desc  ||--o{ coupon           : "CAMPAIGN"
-    campaign_desc  ||--o{ coupon_redempt   : "CAMPAIGN"
-    coupon         ||--o{ coupon_redempt   : "COUPON_UPC + CAMPAIGN"
-```
-
-**Key columns:** `household_key` (household), `PRODUCT_ID` (product), `CAMPAIGN` (campaign), `COUPON_UPC` (coupon, only unique together with `CAMPAIGN`). `causal_data` links to sales through `PRODUCT_ID` + `STORE_ID` + `WEEK_NO`.
+| 1 | `transaction_data.csv` | Every product purchased, one row per receipt line | 2,595,732 | [Link](https://www.kaggle.com/datasets/frtgnn/dunnhumby-the-complete-journey/data?select=transaction_data.csv) |
+| 2 | `product.csv` | Product catalog (department, brand, commodity, size) | 92,353 | [Link](https://www.kaggle.com/datasets/frtgnn/dunnhumby-the-complete-journey/data?select=product.csv) |
+| 3 | `hh_demographic.csv` | Household demographics (only for a subset of households) | 801 | [Link](https://www.kaggle.com/datasets/frtgnn/dunnhumby-the-complete-journey/data?select=hh_demographic.csv) |
+| 4 | `campaign_desc.csv` | Campaign type and start/end day | 30 | [Link](https://www.kaggle.com/datasets/frtgnn/dunnhumby-the-complete-journey/data?select=campaign_desc.csv) |
+| 5 | `campaign_table.csv` | Which households received which campaign | 7,208 | [Link](https://www.kaggle.com/datasets/frtgnn/dunnhumby-the-complete-journey/data?select=campaign_table.csv) |
+| 6 | `coupon.csv` | Coupons per campaign and the products they are valid for | 124,548 | [Link](https://www.kaggle.com/datasets/frtgnn/dunnhumby-the-complete-journey/data?select=coupon.csv) |
+| 7 | `coupon_redempt.csv` | Coupons redeemed by each household | 2,318 | [Link](https://www.kaggle.com/datasets/frtgnn/dunnhumby-the-complete-journey/data?select=coupon_redempt.csv) |
+| 8 | `causal_data.csv` | Products featured in the weekly mailer or an in-store display, by store and week | 36,786,524 | [Link](https://www.kaggle.com/datasets/frtgnn/dunnhumby-the-complete-journey/data?select=causal_data.csv) |
 
 ## Column reference
 
@@ -151,4 +133,4 @@ For TypeA campaigns this table is the pool of possible coupons (each household r
 
 ## Source and license
 
-Dataset provided by **dunnhumby** ([Source Files](<SOURCE_LINK>)). Please review the dataset terms of use before reusing or redistributing the data.
+The data originates from **dunnhumby** ("The Complete Journey", Source Files) and was downloaded from [Kaggle](https://www.kaggle.com/datasets/frtgnn/dunnhumby-the-complete-journey). Please review the dataset's license and terms of use on its Kaggle page before reusing or redistributing the data.
