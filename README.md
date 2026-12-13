@@ -8,7 +8,7 @@ The project follows the medallion architecture and was inspired by the SQL Data 
 
 ## Architecture
 
-![High Level Architecture](docs/data_architecture.png)
+![High Level Architecture](docs/01-data_architecture.png)
 
 | Layer | Object type | Load | What happens |
 |---|---|---|---|
@@ -18,7 +18,7 @@ The project follows the medallion architecture and was inspired by the SQL Data 
 
 ### Data flow
 
-![Data Flow](docs/data_flow.png)
+![Data Flow](docs/03-data_flow.png)
 
 ---
 
@@ -37,13 +37,17 @@ Dunnhumby – The Complete Journey contains two years of household-level shoppin
 | `coupon_redempt` | 2,318 | Coupons redeemed by households |
 | `causal_data` | 36,786,524 | Weekly in-store display and mailer promotions per product and store |
 
+### How the source tables relate
+
+![Data Integration](docs/02-data_integration.png)
+
 > Files that exceed GitHub's 100 MB limit are not stored in this repository. Download the dataset from Kaggle and place the CSV files in `datasets/` before running the Bronze load.
 
 ---
 
 ## Data Model (Gold Layer)
 
-![Data Model](docs/data_model.png)
+![Data Model](docs/04-data_model.png)
 
 ### Dimensions
 
@@ -118,7 +122,7 @@ The `transaction_data` Silver load was reconciled against Bronze: same row count
 dunnhumby-data-warehouse/
 │
 ├── datasets/        # Source CSV files (see note above)
-├── docs/            # Architecture, data flow and data model diagrams
+├── docs/            # Architecture, data integration, data flow and data model diagrams
 ├── scripts/         # SQL scripts for the Bronze, Silver and Gold layers
 ├── tests/           # Gold layer quality checks
 ├── LICENSE
