@@ -33,9 +33,9 @@ Dunnhumby – The Complete Journey contains two years of household-level shoppin
 | `hh_demographic` | 801 | Demographics for a subset of households |
 | `campaign_desc` | 30 | Campaign type and run dates |
 | `campaign_table` | 7,208 | Which household received which campaign |
-| `coupon` | — | Coupons per campaign and the products they are valid for |
+| `coupon` | 124,548 | Coupons per campaign and the products they are valid for |
 | `coupon_redempt` | 2,318 | Coupons redeemed by households |
-| `causal_data` | — | Weekly in-store display and mailer promotions per product and store |
+| `causal_data` | 36,786,524 | Weekly in-store display and mailer promotions per product and store |
 
 > Files that exceed GitHub's 100 MB limit are not stored in this repository. Download the dataset from Kaggle and place the CSV files in `datasets/` before running the Bronze load.
 
