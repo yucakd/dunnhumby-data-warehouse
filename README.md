@@ -152,3 +152,10 @@ SQL Server · T-SQL · SSMS · draw.io
 
 This project is licensed under the [MIT License](LICENSE).
 The dataset is provided by dunnhumby; please refer to its own terms of use.
+
+
+---
+
+## Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/do%C4%9Fukan-yucak-618313434/)
